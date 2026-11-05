@@ -1,0 +1,16 @@
+
+<div class="container">
+  <h1>Student Dashboard 🎓</h1>
+
+  <div class="card">
+    <h2>Welcome, {{ studentName }}!</h2>
+
+    <button (click)="toggleGrade()">
+      Show / Hide My Grade
+    </button>
+
+    @if (showGrade) {
+      <p>Grade: {{ grade }}</p>
+    }
+  </div>
+</div>
