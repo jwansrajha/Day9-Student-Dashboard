@@ -73,7 +73,7 @@ cd student-backend
 ./mvnw spring-boot:run
 ```
 
-Backend runs at `http://localhost:8080`.
+Backend runs at `http://localhost:8082`.
 
 ### 3. Frontend
 
@@ -83,7 +83,7 @@ npm install
 npm start
 ```
 
-Open `http://localhost:4200` in your browser.
+Open `http://localhost:4207` in your browser.
 
 ## 🎯 Learning Outcomes
 
@@ -98,3 +98,8 @@ Through this project, I practiced:
 ---
 
 **Internship Training – Day 9 | Asal**
+
+### Local ports
+
+Angular: http://localhost:4207 · Spring Boot: http://localhost:8082.
+Start Angular with `npm start` in `student-frontend`.

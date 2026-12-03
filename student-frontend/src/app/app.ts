@@ -18,7 +18,7 @@ export class App implements OnInit {
 
   ngOnInit() {
     this.http.get<{ name: string; grade: number }>(
-      'http://localhost:8080/api/database'
+      'http://localhost:8082/api/database'
     ).subscribe(data => {
       this.studentName = data.name;
       this.grade = data.grade;
